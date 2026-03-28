@@ -16,7 +16,7 @@ export default function App() {
         <View style={styles.container}>
             <View style={styles.content}>
                 <Text style={styles.title}>你最喜歡哪張照片呢？</Text>
-                <Text style={styles.title2}>從相簿裡選出一張圖片吧</Text>
+                <Text style={styles.title2}>從相簿裡選出一張圖片吧!</Text>
 
                 <View style={styles.imageContainer}>
                     {photo && (
